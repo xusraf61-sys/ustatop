@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ustatop
+    runtime: static
+    buildCommand: echo Static-site-ready
+    staticPublishPath: .
